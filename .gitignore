@@ -1,0 +1,11 @@
+.DS_Store
+SSH-KEY
+SSH-KEY.pub
+.env
+.env.*
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+*.log
+.scratch/

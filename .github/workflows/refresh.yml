@@ -1,0 +1,90 @@
+name: Refresh NOTAM data
+
+on:
+  schedule:
+    # Hourly at minute 17 (UTC). GitHub may delay scheduled runs under load.
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: notam-refresh
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run Python tests
+        run: python3 -m unittest discover -s tests -t tests -v
+
+      - name: Run page logic tests
+        run: node --test tests/test_logic.mjs
+
+      - name: Run headless browser smoke check
+        run: python3 tests/smoke.py
+
+      - name: Build site from NMS
+        env:
+          NMS_CLIENT_ID: ${{ secrets.NMS_CLIENT_ID }}
+          NMS_CLIENT_SECRET: ${{ secrets.NMS_CLIENT_SECRET }}
+          NMS_BASE_URL: ${{ vars.NMS_BASE_URL || 'https://api-staging.cgifederal-aim.com' }}
+        run: |
+          set +e
+          python3 scripts/build.py --strict
+          code=$?
+          set -e
+          if [ "$code" -eq 2 ]; then
+            echo "::warning title=NMS refresh failed::The API refresh failed; a stale-data page will be committed and deployed."
+            exit 0
+          fi
+          exit "$code"
+
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data public
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore: refresh NOTAM data"
+            git push || (git pull --rebase --autostash && git push)
+          fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

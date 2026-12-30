@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HX NOTAM Scan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>HX NOTAM Scan</h1>
+      <span id="env-badge" class="pill env">…</span>
+    </div>
+    <div id="freshness" class="freshness" aria-live="polite"></div>
+  </header>
+
+  <div id="stale-banner" class="banner banner-stale" role="alert" hidden></div>
+  <div id="partial-banner" class="banner banner-warn" role="status" hidden></div>
+
+  <nav class="tabs" role="tablist" aria-label="Views">
+    <button class="tab active" data-tab="flight" role="tab" aria-selected="true">Flight Search</button>
+    <button class="tab" data-tab="all" role="tab" aria-selected="false">All NOTAMs <span id="count-all" class="count"></span></button>
+    <button class="tab" data-tab="routes" role="tab" aria-selected="false">Routes</button>
+    <button class="tab" data-tab="keywords" role="tab" aria-selected="false">Keywords</button>
+    <button class="tab" data-tab="alerts" role="tab" aria-selected="false">Alerts <span id="alerts-badge" class="badge" hidden></span></button>
+  </nav>
+
+  <main>
+    <section id="panel-flight" class="panel active" role="tabpanel">
+      <form id="flight-form" class="search-row">
+        <label for="flight-input" class="sr-only">Flight number</label>
+        <input id="flight-input" placeholder="Flight number, e.g. HX600" autocomplete="off" spellcheck="false">
+        <button type="submit" class="primary">Search</button>
+      </form>
+      <div id="flight-summary" class="summary" hidden></div>
+      <div id="flight-empty" class="empty" hidden></div>
+      <div id="flight-filters" class="filters" hidden>
+        <label>Search text <input id="flight-text" type="search" placeholder="runway, ILS, TWY …"></label>
+        <label>Validity
+          <select id="flight-lookahead">
+            <option value="all">All active</option>
+            <option value="now">Effective now</option>
+            <option value="6">Next 6 hours</option>
+            <option value="12">Next 12 hours</option>
+            <option value="24">Next 24 hours</option>
+            <option value="48">Next 48 hours</option>
+            <option value="72">Next 72 hours</option>
+          </select>
+        </label>
+        <label class="check"><input id="flight-keyword-only" type="checkbox"> Keyword matches only</label>
+      </div>
+      <div id="flight-count" class="muted" hidden></div>
+      <div id="flight-results"></div>
+    </section>
+
+    <section id="panel-all" class="panel" role="tabpanel" hidden>
+      <div class="filters">
+        <label>Location <select id="all-location"><option value="">All locations</option></select></label>
+        <label>Classification <select id="all-classification"><option value="">All classifications</option></select></label>
+        <label>Validity
+          <select id="all-lookahead">
+            <option value="all">All active</option>
+            <option value="now">Effective now</option>
+            <option value="6">Next 6 hours</option>
+            <option value="12">Next 12 hours</option>
+            <option value="24">Next 24 hours</option>
+            <option value="48">Next 48 hours</option>
+            <option value="72">Next 72 hours</option>
+          </select>
+        </label>
+        <label>Search text <input id="all-text" type="search" placeholder="NOTAM number, text …"></label>
+        <label class="check"><input id="all-keyword-only" type="checkbox"> Keyword matches only</label>
+        <button id="all-reset" type="button" class="ghost">Reset filters</button>
+      </div>
+      <div id="all-count" class="muted"></div>
+      <div id="all-results"></div>
+    </section>
+
+    <section id="panel-routes" class="panel" role="tabpanel" hidden>
+      <p class="muted">Flight number → watch locations. Routes are saved in this browser. Repo seed routes come from config. Only configured watch locations can be used.</p>
+      <form id="route-form" class="search-row wrap">
+        <label for="route-flight" class="sr-only">Flight number</label>
+        <input id="route-flight" placeholder="Flight number, e.g. HX600" autocomplete="off" spellcheck="false">
+        <label for="route-codes" class="sr-only">ICAO designators</label>
+        <input id="route-codes" placeholder="ICAO codes, e.g. VHHH, VHHK, RJTT" autocomplete="off" spellcheck="false" list="watch-list">
+        <datalist id="watch-list"></datalist>
+        <button type="submit" class="primary" id="route-save">Save route</button>
+        <button type="button" class="ghost" id="route-cancel" hidden>Cancel</button>
+      </form>
+      <div id="route-msg" class="msg" role="status" hidden></div>
+      <div class="toolbar">
+        <button type="button" id="routes-export" class="ghost">Export JSON</button>
+        <button type="button" id="routes-import-btn" class="ghost">Import JSON</button>
+        <input type="file" id="routes-import" accept="application/json,.json" hidden>
+        <button type="button" id="routes-reset" class="ghost">Reset to seed routes</button>
+      </div>
+      <div id="routes-list"></div>
+    </section>
+
+    <section id="panel-keywords" class="panel" role="tabpanel" hidden>
+      <p class="muted">Keywords are scanned case-insensitively in NOTAM number, raw text, ICAO text and local text. Matching NOTAMs are highlighted in every view. Saved in this browser.</p>
+      <form id="keyword-form" class="search-row">
+        <label for="keyword-input" class="sr-only">Add keyword</label>
+        <input id="keyword-input" placeholder="Add keyword, e.g. runway closure" autocomplete="off">
+        <button type="submit" class="primary">Add keyword</button>
+      </form>
+      <div id="keyword-msg" class="msg" role="status" hidden></div>
+      <div id="keyword-list" class="chips"></div>
+      <div class="toolbar">
+        <button type="button" id="keywords-export" class="ghost">Export JSON</button>
+        <button type="button" id="keywords-import-btn" class="ghost">Import JSON</button>
+        <input type="file" id="keywords-import" accept="application/json,.json" hidden>
+        <button type="button" id="keywords-reset" class="ghost">Reset to defaults</button>
+      </div>
+    </section>
+
+    <section id="panel-alerts" class="panel" role="tabpanel" hidden>
+      <div class="filters">
+        <label>Alert window
+          <select id="alerts-window">
+            <option value="6">Last 6 hours</option>
+            <option value="12">Last 12 hours</option>
+            <option value="24">Last 24 hours</option>
+            <option value="48">Last 48 hours</option>
+            <option value="72">Last 72 hours</option>
+          </select>
+        </label>
+        <span id="alerts-note" class="muted"></span>
+      </div>
+      <div id="alerts-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Data source: FAA NMS-API. Informational use only — not an official flight briefing. Check NOTAM validity and official sources before flight.</span>
+  </footer>
+
+  <script src="logic.js"></script>
+  <script src="data.js"></script>
+  <script src="alerts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

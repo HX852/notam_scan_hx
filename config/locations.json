@@ -1,0 +1,332 @@
+{
+ "locations": [
+  {
+   "icao": "ZBAA",
+   "type": "airport"
+  },
+  {
+   "icao": "ZBAD",
+   "type": "airport"
+  },
+  {
+   "icao": "ZUCK",
+   "type": "airport"
+  },
+  {
+   "icao": "ZUUU",
+   "type": "airport"
+  },
+  {
+   "icao": "ZJSY",
+   "type": "airport"
+  },
+  {
+   "icao": "ZJHK",
+   "type": "airport"
+  },
+  {
+   "icao": "ZSHC",
+   "type": "airport"
+  },
+  {
+   "icao": "ZSNJ",
+   "type": "airport"
+  },
+  {
+   "icao": "ZSSS",
+   "type": "airport"
+  },
+  {
+   "icao": "ZSPD",
+   "type": "airport"
+  },
+  {
+   "icao": "ZBLA",
+   "type": "airport"
+  },
+  {
+   "icao": "ZPLJ",
+   "type": "airport"
+  },
+  {
+   "icao": "VHHH",
+   "type": "airport"
+  },
+  {
+   "icao": "RCTP",
+   "type": "airport"
+  },
+  {
+   "icao": "WADD",
+   "type": "airport"
+  },
+  {
+   "icao": "RJFF",
+   "type": "airport"
+  },
+  {
+   "icao": "ROAH",
+   "type": "airport"
+  },
+  {
+   "icao": "RJBB",
+   "type": "airport"
+  },
+  {
+   "icao": "RJCC",
+   "type": "airport"
+  },
+  {
+   "icao": "RJAA",
+   "type": "airport"
+  },
+  {
+   "icao": "VRMM",
+   "type": "airport"
+  },
+  {
+   "icao": "RKSI",
+   "type": "airport"
+  },
+  {
+   "icao": "VTBS",
+   "type": "airport"
+  },
+  {
+   "icao": "VTSP",
+   "type": "airport"
+  },
+  {
+   "icao": "PGSN",
+   "type": "airport"
+  },
+  {
+   "icao": "VVDN",
+   "type": "airport"
+  },
+  {
+   "icao": "PTRO",
+   "type": "airport"
+  },
+  {
+   "icao": "CYVR",
+   "type": "airport"
+  },
+  {
+   "icao": "YMML",
+   "type": "airport"
+  },
+  {
+   "icao": "YSSY",
+   "type": "airport"
+  },
+  {
+   "icao": "ZYHB",
+   "type": "airport"
+  },
+  {
+   "icao": "ZPPP",
+   "type": "airport"
+  },
+  {
+   "icao": "ZLDH",
+   "type": "airport"
+  },
+  {
+   "icao": "ZLXY",
+   "type": "airport"
+  },
+  {
+   "icao": "ZLLL",
+   "type": "airport"
+  },
+  {
+   "icao": "ZGSZ",
+   "type": "airport"
+  },
+  {
+   "icao": "RCKH",
+   "type": "airport"
+  },
+  {
+   "icao": "WARR",
+   "type": "airport"
+  },
+  {
+   "icao": "RJFK",
+   "type": "airport"
+  },
+  {
+   "icao": "RJGG",
+   "type": "airport"
+  },
+  {
+   "icao": "RJCH",
+   "type": "airport"
+  },
+  {
+   "icao": "RJTT",
+   "type": "airport"
+  },
+  {
+   "icao": "VCBI",
+   "type": "airport"
+  },
+  {
+   "icao": "RKSS",
+   "type": "airport"
+  },
+  {
+   "icao": "VTBD",
+   "type": "airport"
+  },
+  {
+   "icao": "PGUM",
+   "type": "airport"
+  },
+  {
+   "icao": "VVTS",
+   "type": "airport"
+  },
+  {
+   "icao": "RPVM",
+   "type": "airport"
+  },
+  {
+   "icao": "CYYC",
+   "type": "airport"
+  },
+  {
+   "icao": "YMAV",
+   "type": "airport"
+  },
+  {
+   "icao": "YBBN",
+   "type": "airport"
+  },
+  {
+   "icao": "ZBTJ",
+   "type": "airport"
+  },
+  {
+   "icao": "ZUTF",
+   "type": "airport"
+  },
+  {
+   "icao": "VMMC",
+   "type": "airport"
+  },
+  {
+   "icao": "ZLXN",
+   "type": "airport"
+  },
+  {
+   "icao": "WIII",
+   "type": "airport"
+  },
+  {
+   "icao": "RKPC",
+   "type": "airport"
+  },
+  {
+   "icao": "VTBU",
+   "type": "airport"
+  },
+  {
+   "icao": "RPLC",
+   "type": "airport"
+  },
+  {
+   "icao": "RPMD",
+   "type": "airport"
+  },
+  {
+   "icao": "CYEG",
+   "type": "airport"
+  },
+  {
+   "icao": "YPAD",
+   "type": "airport"
+  },
+  {
+   "icao": "ZUGY",
+   "type": "airport"
+  },
+  {
+   "icao": "ZYCC",
+   "type": "airport"
+  },
+  {
+   "icao": "ZWWW",
+   "type": "airport"
+  },
+  {
+   "icao": "WAAA",
+   "type": "airport"
+  },
+  {
+   "icao": "VOMM",
+   "type": "airport"
+  },
+  {
+   "icao": "VTCC",
+   "type": "airport"
+  },
+  {
+   "icao": "RPLL",
+   "type": "airport"
+  },
+  {
+   "icao": "VVNB",
+   "type": "airport"
+  },
+  {
+   "icao": "KSEA",
+   "type": "airport"
+  },
+  {
+   "icao": "ZSFZ",
+   "type": "airport"
+  },
+  {
+   "icao": "WSSS",
+   "type": "airport"
+  },
+  {
+   "icao": "VOBL",
+   "type": "airport"
+  },
+  {
+   "icao": "YBCS",
+   "type": "airport"
+  },
+  {
+   "icao": "VLVT",
+   "type": "airport"
+  },
+  {
+   "icao": "ZGNN",
+   "type": "airport"
+  },
+  {
+   "icao": "YSCB",
+   "type": "airport"
+  },
+  {
+   "icao": "RCMQ",
+   "type": "airport"
+  },
+  {
+   "icao": "RJOB",
+   "type": "airport"
+  },
+  {
+   "icao": "RJFT",
+   "type": "airport"
+  },
+  {
+   "icao": "RJOH",
+   "type": "airport"
+  }
+ ]
+}

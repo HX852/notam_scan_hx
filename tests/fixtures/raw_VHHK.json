@@ -1,0 +1,570 @@
+{
+ "status": "Success",
+ "data": {
+  "geojson": [
+   {
+    "type": "Feature",
+    "properties": {
+     "coreNOTAMData": {
+      "notamEvent": {
+       "scenario": "982"
+      },
+      "notam": {
+       "id": "NMS_ID_1797993809158000",
+       "series": "A",
+       "number": "A2964/26",
+       "year": "2026",
+       "type": "N",
+       "issued": "2026-12-23T02:43:00.000Z",
+       "affectedFir": "VHHK",
+       "selectionCode": "QNMAU",
+       "traffic": "IV",
+       "purpose": "BO ",
+       "scope": "E ",
+       "minimumFl": "000",
+       "maximumFl": "999",
+       "location": "VHHK",
+       "effectiveStart": "2027-01-06T02:00:00.000Z",
+       "effectiveEnd": "2027-01-06T04:00:00.000Z",
+       "text": "SIU MO TO DVOR/DME 'SMT' 114.80 MHZ/CH95X NOT AVBL DUE MAINT.",
+       "classification": "INTL",
+       "accountId": "VHHHYNYX",
+       "lastUpdated": "2026-12-23T02:43:00.000Z",
+       "icaoLocation": "VHHK",
+       "coordinates": "2003N11500E",
+       "radius": "25"
+      },
+      "notamTranslation": [
+       {
+        "type": "ICAO",
+        "formattedText": "A2964/26 NOTAMN\r\nQ) VHHK/QNMAU/IV/BO /E /000/999/2003N11500E025\r\nA) VHHK B) 2701060200 C) 2701060400\r\nE) SIU MO TO DVOR/DME 'SMT' 114.80 MHZ/CH95X NOT AVBL DUE MAINT."
+       }
+      ]
+     }
+    },
+    "geometry": {
+     "type": "GeometryCollection",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          114.99999999999999,
+          20.465919976547333
+         ],
+         [
+          115.07708578272143,
+          20.4595844519155
+         ],
+         [
+          115.15181089649819,
+          20.440771919750574
+         ],
+         [
+          115.2218886793612,
+          20.4100584175216
+         ],
+         [
+          115.28517794528551,
+          20.368383925044355
+         ],
+         [
+          115.33974949312052,
+          20.317022964927617
+         ],
+         [
+          115.38394545608597,
+          20.257544857468332
+         ],
+         [
+          115.41642960439559,
+          20.191764966680502
+         ],
+         [
+          115.4362270918449,
+          20.12168855238232
+         ],
+         [
+          115.4427525560356,
+          20.04944905515361
+         ],
+         [
+          115.43582591580696,
+          19.977242782408442
+         ],
+         [
+          115.41567563570227,
+          19.90726203473827
+         ],
+         [
+          115.3829296277961,
+          19.841628715284163
+         ],
+         [
+          115.338594323232,
+          19.782330406754564
+         ],
+         [
+          115.2840227620106,
+          19.731160787774837
+         ],
+         [
+          115.22087281717576,
+          19.689666100076973
+         ],
+         [
+          115.1510568892602,
+          19.659099178144015
+         ],
+         [
+          115.07668458152529,
+          19.640382320488396
+         ],
+         [
+          114.99999999999999,
+          19.63408002345266
+         ],
+         [
+          114.92331541847471,
+          19.640382320488396
+         ],
+         [
+          114.8489431107398,
+          19.659099178144015
+         ],
+         [
+          114.77912718282424,
+          19.689666100076973
+         ],
+         [
+          114.7159772379894,
+          19.731160787774837
+         ],
+         [
+          114.66140567676798,
+          19.782330406754564
+         ],
+         [
+          114.6170703722039,
+          19.841628715284163
+         ],
+         [
+          114.58432436429774,
+          19.90726203473827
+         ],
+         [
+          114.56417408419301,
+          19.977242782408442
+         ],
+         [
+          114.55724744396441,
+          20.04944905515361
+         ],
+         [
+          114.56377290815512,
+          20.12168855238232
+         ],
+         [
+          114.5835703956044,
+          20.191764966680502
+         ],
+         [
+          114.61605454391403,
+          20.257544857468332
+         ],
+         [
+          114.66025050687948,
+          20.317022964927617
+         ],
+         [
+          114.71482205471449,
+          20.368383925044355
+         ],
+         [
+          114.77811132063879,
+          20.4100584175216
+         ],
+         [
+          114.84818910350181,
+          20.440771919750574
+         ],
+         [
+          114.92291421727857,
+          20.4595844519155
+         ],
+         [
+          114.99999999999999,
+          20.465919976547333
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "coreNOTAMData": {
+      "notamEvent": {
+       "scenario": "6000"
+      },
+      "notam": {
+       "id": "NMS_ID_1796083368149000",
+       "series": "A",
+       "number": "A2814/26",
+       "year": "2026",
+       "type": "R",
+       "issued": "2026-12-01T00:02:00Z",
+       "affectedFir": "VHHK",
+       "selectionCode": "QKKKK",
+       "traffic": "K",
+       "purpose": "K",
+       "scope": "K",
+       "minimumFl": "000",
+       "maximumFl": "999",
+       "location": "VHHK",
+       "effectiveStart": "2026-12-01T00:00:00Z",
+       "effectiveEnd": "2027-01-01T00:00:00Z",
+       "estimated": "True",
+       "text": "CHECKLIST\r\nYEAR=2026 2117 2483 2486 2532 2551 2554 2581 2714 2734 2735 2737 2738\r\n          2746 2772 2773 2774 2775 2776 2797 2798 2799 2800 2801 2802\r\n          2803 2805 2806 2807 2808 2811 2812 2813\r\n \r\nLATEST AIP AMENDMENT:  1/27\r\n\r\nCHECKLIST OF AIP SUP AND AIC\r\n\r\nAIP SUP: \r\n12/24 15/24 05/25 26/25 27/25 28/25 06/26 07/26 14/26 16/26\r\n17/26 21/26 22/26 23/26 25/26 26/26 27/26\r\n\r\nAIC: \r\n23/18 06/19 11/19 02/20 20/20 23/20 24/20 25/20 27/20 32/20\r\n05/21 06/21 24/21 37/21 39/21 13/22 23/22 01/23 06/23 07/23\r\n25/23 26/23 34/23 13/24 14/24 15/24 16/24 17/24 22/24 30/24\r\n31/24 32/24 02/25 03/25 06/25 07/25 09/25 12/25 13/25 14/25\r\n17/25 18/25 20/25 24/25 25/25 26/25 27/25 31/25 01/26 02/26\r\n05/26 07/26 08/26 09/26 10/26 11/26 12/26 13/26 \r\n14/26 15/26 16/26 17/26 18/26",
+       "classification": "INTL",
+       "accountId": "VHHHYNYX",
+       "lastUpdated": "2026-12-01T00:35:00Z",
+       "icaoLocation": "VHHK",
+       "coordinates": "2003N11500E",
+       "radius": "999"
+      },
+      "notamTranslation": [
+       {
+        "type": "ICAO",
+        "formattedText": "A2814/26 NOTAMR A2524/26\r\nQ) VHHK/QKKKK/K /K  /K /000/999/2003N11500E999\r\nA) VHHK B) 2612010000 C) 2701010000EST\r\nE) CHECKLIST\r\nYEAR=2026 2117 2483 2486 2532 2551 2554 2581 2714 2734 2735 2737 2738\r\n          2746 2772 2773 2774 2775 2776 2797 2798 2799 2800 2801 2802\r\n          2803 2805 2806 2807 2808 2811 2812 2813\r\n \r\nLATEST AIP AMENDMENT:  1/27\r\n\r\nCHECKLIST OF AIP SUP AND AIC\r\n\r\nAIP SUP: \r\n12/24 15/24 05/25 26/25 27/25 28/25 06/26 07/26 14/26 16/26\r\n17/26 21/26 22/26 23/26 25/26 26/26 27/26\r\n\r\nAIC: \r\n23/18 06/19 11/19 02/20 20/20 23/20 24/20 25/20 27/20 32/20\r\n05/21 06/21 24/21 37/21 39/21 13/22 23/22 01/23 06/23 07/23\r\n25/23 26/23 34/23 13/24 14/24 15/24 16/24 17/24 22/24 30/24\r\n31/24 32/24 02/25 03/25 06/25 07/25 09/25 12/25 13/25 14/25\r\n17/25 18/25 20/25 24/25 25/25 26/25 27/25 31/25 01/26 02/26\r\n05/26 07/26 08/26 09/26 10/26 11/26 12/26 13/26 \r\n14/26 15/26 16/26 17/26 18/26"
+       }
+      ]
+     }
+    },
+    "geometry": {
+     "type": "GeometryCollection",
+     "geometries": [
+      {
+       "type": "Point",
+       "coordinates": [
+        115.0,
+        20.05
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "coreNOTAMData": {
+      "notamEvent": {
+       "scenario": "982"
+      },
+      "notam": {
+       "id": "NMS_ID_1793591892591000",
+       "series": "A",
+       "number": "A2532/26",
+       "year": "2026",
+       "type": "N",
+       "issued": "2026-11-02T03:57:00.000Z",
+       "affectedFir": "VHHK",
+       "selectionCode": "QXXXX",
+       "traffic": "IV",
+       "purpose": "NBO",
+       "scope": "E ",
+       "minimumFl": "000",
+       "maximumFl": "999",
+       "location": "VHHK",
+       "effectiveStart": "2026-11-09T00:00:00.000Z",
+       "effectiveEnd": "PERM",
+       "text": "REF AIP HK ENR 1.8 PARA 8.2G AND H, FLAS BTN HONG KONG FIR AND\r\nXIAMEN/SHANGHAI CONTROL AREA FOR ROUTES A470 AND M503, \r\nCHANGES AS FLW:\r\n\r\n1) FLAS BTN HONG KONG FIR AND XIAMEN CONTROL AREA:\r\n-FLAS LEVELS FOR A470:\r\n\r\nEXIT XIAMEN CONTROL AREA - LANDING HONG KONG OR MACAO:\r\nS0660, S0720, S0780\r\n\r\nEXIT XIAMEN CONTROL AREA AND TRANSITING HONG KONG FIR:\r\nS0660, S0720\r\n\r\n2) FLAS BTN HONG  KONG FIR TO SHANGHAI CONTROL AREA:\r\n-FLAS LEVELS FOR A470:\r\n\r\nEXIT SHANGHAI CONTROL AREA AND TRANSITING HONG KONG FIR:\r\nFL280 (FOR TRAFFIC DEPARTING FROM XIAMEN CONTROL AREA ONLY,\r\nOTHER TRAFFIC SUBJ TO COOR), FL300, FL360, FL380, FL400\r\n\r\nEXIT HONG KONG FIR - LANDING AT HANGZHOU, YIWU OR NINGBO:\r\nS0810 (SUBJ COOR), FL330, FL350\r\n\r\n-FLAS LEVELS FOR M503\r\n\r\nLANDING HONG KONG: FL300",
+       "classification": "INTL",
+       "accountId": "VHHHYNYX",
+       "lastUpdated": "2026-11-02T03:58:00.000Z",
+       "icaoLocation": "VHHK",
+       "coordinates": "2003N11500E",
+       "radius": "214"
+      },
+      "notamTranslation": [
+       {
+        "type": "ICAO",
+        "formattedText": "A2532/26 NOTAMN\r\nQ) VHHK/QXXXX/IV/NBO/E /000/999/2003N11500E214\r\nA) VHHK B) 2611090000 C) PERM\r\nE) REF AIP HK ENR 1.8 PARA 8.2G AND H, FLAS BTN HONG KONG FIR AND\r\nXIAMEN/SHANGHAI CONTROL AREA FOR ROUTES A470 AND M503, \r\nCHANGES AS FLW:\r\n\r\n1) FLAS BTN HONG KONG FIR AND XIAMEN CONTROL AREA:\r\n-FLAS LEVELS FOR A470:\r\n\r\nEXIT XIAMEN CONTROL AREA - LANDING HONG KONG OR MACAO:\r\nS0660, S0720, S0780\r\n\r\nEXIT XIAMEN CONTROL AREA AND TRANSITING HONG KONG FIR:\r\nS0660, S0720\r\n\r\n2) FLAS BTN HONG  KONG FIR TO SHANGHAI CONTROL AREA:\r\n-FLAS LEVELS FOR A470:\r\n\r\nEXIT SHANGHAI CONTROL AREA AND TRANSITING HONG KONG FIR:\r\nFL280 (FOR TRAFFIC DEPARTING FROM XIAMEN CONTROL AREA ONLY,\r\nOTHER TRAFFIC SUBJ TO COOR), FL300, FL360, FL380, FL400\r\n\r\nEXIT HONG KONG FIR - LANDING AT HANGZHOU, YIWU OR NINGBO:\r\nS0810 (SUBJ COOR), FL330, FL350\r\n\r\n-FLAS LEVELS FOR M503\r\n\r\nLANDING HONG KONG: FL300"
+       }
+      ]
+     }
+    },
+    "geometry": {
+     "type": "GeometryCollection",
+     "geometries": [
+      {
+       "type": "Point",
+       "coordinates": [
+        115,
+        20.05
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "coreNOTAMData": {
+      "notamEvent": {
+       "scenario": "6000"
+      },
+      "notam": {
+       "id": "NMS_ID_1793591933746558",
+       "series": "A",
+       "number": "A2532/26",
+       "year": "2026",
+       "type": "N",
+       "issued": "2026-11-02T03:57:00Z",
+       "affectedFir": "VHHK",
+       "selectionCode": "QXXXX",
+       "traffic": "IV",
+       "purpose": "NBO",
+       "scope": "E",
+       "minimumFl": "000",
+       "maximumFl": "999",
+       "location": "VHHK",
+       "effectiveStart": "2026-11-09T00:00:00Z",
+       "effectiveEnd": "PERM",
+       "text": "REF AIP HK ENR 1.8 PARA 8.2G AND H, FLAS BTN HONG KONG FIR AND\r\nXIAMEN/SHANGHAI CONTROL AREA FOR ROUTES A470 AND M503, \r\nCHANGES AS FLW:\r\n\r\n1) FLAS BTN HONG KONG FIR AND XIAMEN CONTROL AREA:\r\n-FLAS LEVELS FOR A470:\r\n\r\nEXIT XIAMEN CONTROL AREA - LANDING HONG KONG OR MACAO:\r\nS0660, S0720, S0780\r\n\r\nEXIT XIAMEN CONTROL AREA AND TRANSITING HONG KONG FIR:\r\nS0660, S0720\r\n\r\n2) FLAS BTN HONG  KONG FIR TO SHANGHAI CONTROL AREA:\r\n-FLAS LEVELS FOR A470:\r\n\r\nEXIT SHANGHAI CONTROL AREA AND TRANSITING HONG KONG FIR:\r\nFL280 (FOR TRAFFIC DEPARTING FROM XIAMEN CONTROL AREA ONLY,\r\nOTHER TRAFFIC SUBJ TO COOR), FL300, FL360, FL380, FL400\r\n\r\nEXIT HONG KONG FIR - LANDING AT HANGZHOU, YIWU OR NINGBO:\r\nS0810 (SUBJ COOR), FL330, FL350\r\n\r\n-FLAS LEVELS FOR M503\r\n\r\nLANDING HONG KONG: FL300",
+       "classification": "INTL",
+       "accountId": "VHHHYNYX",
+       "lastUpdated": "2026-11-02T03:58:00Z",
+       "icaoLocation": "VHHK",
+       "coordinates": "2003N11500E",
+       "radius": "214"
+      },
+      "notamTranslation": [
+       {
+        "type": "ICAO",
+        "formattedText": "A2532/26 NOTAMN\r\nQ) VHHK/QXXXX/IV/NBO/E /000/999/2003N11500E214\r\nA) VHHK B) 2611090000 C) PERM\r\nE) REF AIP HK ENR 1.8 PARA 8.2G AND H, FLAS BTN HONG KONG FIR AND\r\nXIAMEN/SHANGHAI CONTROL AREA FOR ROUTES A470 AND M503, \r\nCHANGES AS FLW:\r\n\r\n1) FLAS BTN HONG KONG FIR AND XIAMEN CONTROL AREA:\r\n-FLAS LEVELS FOR A470:\r\n\r\nEXIT XIAMEN CONTROL AREA - LANDING HONG KONG OR MACAO:\r\nS0660, S0720, S0780\r\n\r\nEXIT XIAMEN CONTROL AREA AND TRANSITING HONG KONG FIR:\r\nS0660, S0720\r\n\r\n2) FLAS BTN HONG  KONG FIR TO SHANGHAI CONTROL AREA:\r\n-FLAS LEVELS FOR A470:\r\n\r\nEXIT SHANGHAI CONTROL AREA AND TRANSITING HONG KONG FIR:\r\nFL280 (FOR TRAFFIC DEPARTING FROM XIAMEN CONTROL AREA ONLY,\r\nOTHER TRAFFIC SUBJ TO COOR), FL300, FL360, FL380, FL400\r\n\r\nEXIT HONG KONG FIR - LANDING AT HANGZHOU, YIWU OR NINGBO:\r\nS0810 (SUBJ COOR), FL330, FL350\r\n\r\n-FLAS LEVELS FOR M503\r\n\r\nLANDING HONG KONG: FL300"
+       }
+      ]
+     }
+    },
+    "geometry": {
+     "type": "GeometryCollection",
+     "geometries": [
+      {
+       "type": "Point",
+       "coordinates": [
+        115.0,
+        20.05
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "coreNOTAMData": {
+      "notamEvent": {
+       "scenario": "982"
+      },
+      "notam": {
+       "id": "NMS_ID_1795654596754000",
+       "series": "A",
+       "number": "A2746/26",
+       "year": "2026",
+       "type": "N",
+       "issued": "2026-11-26T00:56:00.000Z",
+       "affectedFir": "VHHK",
+       "selectionCode": "QOATT",
+       "traffic": "IV",
+       "purpose": "M  ",
+       "scope": "E ",
+       "minimumFl": "000",
+       "maximumFl": "999",
+       "location": "VHHK",
+       "effectiveStart": "2026-12-24T00:00:00.000Z",
+       "effectiveEnd": "2027-01-07T00:00:00.000Z",
+       "text": "NIL AIRAC PUBLICATION FOR EFFECTIVE DATE 24 DEC 2026.",
+       "classification": "INTL",
+       "accountId": "VHHHYNYX",
+       "lastUpdated": "2026-11-26T00:56:00.000Z",
+       "icaoLocation": "VHHK",
+       "coordinates": "2003N11500E",
+       "radius": "214"
+      },
+      "notamTranslation": [
+       {
+        "type": "ICAO",
+        "formattedText": "A2746/26 NOTAMN\r\nQ) VHHK/QOATT/IV/M  /E /000/999/2003N11500E214\r\nA) VHHK B) 2612240000 C) 2701070000\r\nE) NIL AIRAC PUBLICATION FOR EFFECTIVE DATE 24 DEC 2026."
+       }
+      ]
+     }
+    },
+    "geometry": {
+     "type": "GeometryCollection",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          114.99999999999999,
+          23.610274999245217
+         ],
+         [
+          115.67401190139884,
+          23.55487004040989
+         ],
+         [
+          116.32597905244424,
+          23.390475911285115
+         ],
+         [
+          116.9347538863807,
+          23.12247847653032
+         ],
+         [
+          117.48091682931407,
+          22.75960582529077
+         ],
+         [
+          117.94748495616763,
+          22.313576454169272
+         ],
+         [
+          118.3204610967615,
+          21.798644413400858
+         ],
+         [
+          118.58920758173545,
+          21.231071473544144
+         ],
+         [
+          118.7466488195631,
+          20.628556400756352
+         ],
+         [
+          118.78932173124616,
+          20.009648210090408
+         ],
+         [
+          118.71730111379982,
+          19.393165190977264
+         ],
+         [
+          118.53402856129458,
+          18.797636006119102
+         ],
+         [
+          118.24607029443645,
+          18.240774383091924
+         ],
+         [
+          117.86282335919431,
+          17.73899548422775
+         ],
+         [
+          117.396183269386,
+          17.3069800889112
+         ],
+         [
+          116.8601808671277,
+          16.95729199016133
+         ],
+         [
+          116.2705928219832,
+          16.700053996198783
+         ],
+         [
+          115.64452894857021,
+          16.54268807466004
+         ],
+         [
+          114.99999999999999,
+          16.489725000754785
+         ],
+         [
+          114.3554710514298,
+          16.54268807466004
+         ],
+         [
+          113.72940717801679,
+          16.700053996198783
+         ],
+         [
+          113.1398191328723,
+          16.95729199016133
+         ],
+         [
+          112.603816730614,
+          17.3069800889112
+         ],
+         [
+          112.13717664080569,
+          17.73899548422775
+         ],
+         [
+          111.75392970556355,
+          18.240774383091924
+         ],
+         [
+          111.46597143870542,
+          18.797636006119102
+         ],
+         [
+          111.28269888620017,
+          19.393165190977264
+         ],
+         [
+          111.21067826875385,
+          20.009648210090408
+         ],
+         [
+          111.25335118043688,
+          20.628556400756352
+         ],
+         [
+          111.41079241826452,
+          21.23107147354414
+         ],
+         [
+          111.6795389032385,
+          21.798644413400858
+         ],
+         [
+          112.05251504383237,
+          22.313576454169272
+         ],
+         [
+          112.51908317068592,
+          22.75960582529077
+         ],
+         [
+          113.06524611361927,
+          23.12247847653032
+         ],
+         [
+          113.67402094755575,
+          23.390475911285115
+         ],
+         [
+          114.32598809860113,
+          23.55487004040989
+         ],
+         [
+          114.99999999999999,
+          23.610274999245217
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "_fixture_note": "Trimmed to first 5 features from a live staging response; shape preserved."
+}
